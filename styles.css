@@ -1,0 +1,18 @@
+/* Set the link style to none */
+.sub-item-link {
+  text-decoration: none;
+  color: blue;
+}
+.sub-item-link:visited {
+  color: purple;
+}
+.sub-item-link:hover {
+  text-decoration: underline;
+  color: aquamarine;
+}
+.sub-item-link:active {
+  color: red;
+}
+.sub-item-link:focus {
+  outline: 2px solid orange;
+}
